@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EU Stock Ticker Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <h1>EU Stock Ticker Demo</h1>
+
+  <!-- Widget container -->
+  <div id="eu-stock-widget"
+       data-symbols="AIR.PA,BN.PA,DB1.DE"
+       data-theme="light">
+  </div>
+
+  <!-- Theme switcher -->
+  <button id="theme-toggle">Toggle Theme</button>
+
+  <script src="widget.js"></script>
+  <script>
+    // simple theme toggle for demo
+    document.getElementById('theme-toggle').addEventListener('click', () => {
+      const body = document.body;
+      body.classList.toggle('dark');
+      body.classList.toggle('light');
+    });
+  </script>
+</body>
+</html>
